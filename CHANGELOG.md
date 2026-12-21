@@ -1,5 +1,45 @@
 # Changelog
 
+## [0.4.1] - 2026-12-21
+
+F4SE package only.
+
+### 🔄 Changes
+
+- Leader cards now get their traits directly from SS2, including cards from other leader packs.
+- Reopening the leader panel requires less work. Previously loaded traits are kept until the leader list is refreshed or another save is loaded.
+- The panel now loads leader traits and settlement information together.
+- Reduced background processing while the leader panel is closed.
+
+### 🌿 Quality of Life
+
+- The details area now indicates when SS2 could not provide all traits and suggests refreshing the leader list.
+- The details area now indicates when SS2 still needs to check whether a leader can be assigned.
+- The log now includes leader list loading times and any failed trait checks.
+
+### 🛠️ Fixes
+
+- Fixed leader cards incorrectly showing “This card gives no traits.” when their leaders have traits.
+- Fixed the panel occasionally failing to accept input when opened.
+- Fixed keyboard and mouse controls not always returning to their previous state after closing the panel.
+- Fixed outdated leader list updates carrying over after closing the panel or loading another save.
+- Fixed invalid settings occasionally overriding the default panel settings.
+
+## [1.0.1] - 2026-12-21 - Leader Pack
+
+Leader Pack **1.0.1** (ESP + Papyrus scripts).
+
+### 🛠️ Fixes
+
+- Fixed Isabel Cruz not becoming available as a leader after being spared. NBL3 was using the wrong character ID to move her to the Mechanist's Lair.
+- Fixed Bill Sutton and Deb not becoming available as leaders. NBL3 should have set their cards to ignore SS2's commandable requirement.
+- Fixed five leaders whose minor traits were ignored by SS2 because they had no matching weakness.
+  - **Andrew Docker** — Added Overzealous.
+  - **Foggy Winters** — Added Wasteful.
+  - **Jason Martin** — Added Overzealous.
+  - **Katherine Drake** — Added Depressed.
+  - **Maggie Green** — Added Lonewolf.
+
 ## [0.4.0] - 2026-11-26
 
 F4SE package only. The standalone leader pack remains **1.0.0**.

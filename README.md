@@ -89,13 +89,13 @@ The [Releases page](https://github.com/NOBOBYoO/NBL3/releases) provides two inde
 
 ### SS2 — Nobody's Leaders 3
 
-The traditional leader pack. It contains the main ESP and required Papyrus scripts and uses SS2's standard leader-selection interface. Current pack: [v1.0.0](https://github.com/NOBOBYoO/NBL3/releases/tag/v1.0.0-leader-pack). This version does not move when only the overlay changes.
+The traditional leader pack. It contains the main ESP and required Papyrus scripts and uses SS2's standard leader-selection interface. Current pack: [v1.0.1](https://github.com/NOBOBYoO/NBL3/releases/tag/v1.0.1-leader-pack). This version does not move when only the overlay changes.
 
 Also available on Xbox and PC through [Bethesda.net](https://creations.bethesda.net/en/fallout4/details/02a52796-4dac-4399-8f5a-0016cfe82d2c/Nobody__39_s_Leaders_3).
 
 ### NBL3 F4SE
 
-The complete leader pack plus the F4SE module, PrismaUI panel, and configuration. Install this package to use NBL3's leader browser. PC only: it requires F4SE and PrismaUI and is not available on Xbox or Bethesda.net. Current module: [v0.4.0](https://github.com/NOBOBYoO/NBL3/releases/tag/v0.4.0-f4se).
+The complete leader pack plus the F4SE module, PrismaUI panel, and configuration. Install this package to use NBL3's leader browser. PC only: it requires F4SE and PrismaUI and is not available on Xbox or Bethesda.net. Current module: [v0.4.1](https://github.com/NOBOBYoO/NBL3/releases/tag/v0.4.1-f4se).
 
 SHA-256 checksum files are supplied with every GitHub download so the archives can be verified before installation.
 
@@ -114,7 +114,7 @@ The F4SE package additionally requires:
 - [PrismaUI F4](https://www.nexusmods.com/fallout4/mods/105454) **2.2.1.2** (recommended)
 - Microsoft Visual C++ 2015–2022 Redistributable
 
-The v0.4.0 native module declares support for Fallout 4 **1.10.163**, **1.10.980**, **1.10.984**, **1.11.137**, **1.11.159**, **1.11.169**, **1.11.191**, **1.11.221**, and **1.11.240**. PrismaUI F4 **2.2.1.2** is recommended; older PrismaUI versions log a warning. NBL3 0.2.0 does not load with PrismaUI 2.1.1 or newer. Install matching versions of F4SE, Address Library, and other runtime-specific dependencies.
+The v0.4.1 native module declares support for Fallout 4 **1.10.163**, **1.10.980**, **1.10.984**, **1.11.137**, **1.11.159**, **1.11.169**, **1.11.191**, **1.11.221**, and **1.11.240**. PrismaUI F4 **2.2.1.2** is recommended; older PrismaUI versions log a warning. NBL3 0.2.0 does not load with PrismaUI 2.1.1 or newer. Install matching versions of F4SE, Address Library, and other runtime-specific dependencies.
 
 ## Installation
 
